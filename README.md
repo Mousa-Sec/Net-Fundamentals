@@ -1,24 +1,23 @@
-# 🌐 Networking Fundamentals & Network+ Engineering Ledger
+# Networking Fundamentals: CompTIA Network+ Study Notes
 
-A high-fidelity technical repository documenting advanced network engineering, packet analysis, cryptographic transport schemas, and architectural routing configurations modeled after the CompTIA Network+ framework.
-
----
-
-## 🛠️ Core Engineering & Protocol Vectors Demonstrated
-
-This repository serves as a practical testing ground showcasing core competencies in network security engineering, packet forensics, and enterprise infrastructure management:
-
-* **Packet Analysis & Traffic Forensics:** Dissecting frame encodings, tracking raw TCP/UDP hex socket streams, analyzing multi-way handshakes, and diagnosing network anomalies using protocol analyzers (`Wireshark`, `tshark`).
-* **Advanced IP Subnetting & Variable Length Subnet Masking (VLSM):** Dynamic IP allocation, subnet boundary calculation, and CIDR prefix optimization to minimize broadcast domains and maximize IP utilization efficiency.
-* **Routing & Switching Architecture:** Implementing and auditing core routing protocols (OSPF, BGP, RIPv2), configuring Virtual LANs (VLANs/802.1Q), spanning-tree loop prevention (STP), and layer 3 routing boundary behaviors.
-* **Core Network Infrastructure Daemons:** Managing and auditing standard operational protocol structures including DNS zone records, DHCP scope leases, SSH access criteria, and diagnostic ICMP utilities.
-* **Security & Network Hardening Vectors:** Developing perimeter access control lists (ACLs), implementing stateful firewalls, deploying secure virtual private networks (IPsec/SSL VPNs), and mitigating active protocol-level exploits (ARP spoofing, DHCP starvation).
+The notes I wrote while preparing for CompTIA Network+ (N10-009), which I passed in June 2026. They cover all five exam domains, and each topic includes a security angle: how attackers abuse it and how to defend against it.
 
 ---
 
-## 📂 Repository Architecture
+## What's covered
 
-Notes are organised by the five CompTIA Network+ (N10-009) exam domains. Each file covers one exam objective, with study notes, command examples and a security angle showing how attackers abuse it and how to defend against it:
+* **Models and addressing:** the OSI and TCP/IP models, encapsulation, ports, IPv4 and IPv6, subnetting with VLSM and CIDR, and SLAAC.
+* **Switching and routing:** VLANs and 802.1Q trunking, spanning tree (STP), and routing protocols such as OSPF and BGP.
+* **Network services:** DHCP (the DORA process), DNS and record types, time protocols, remote access and VPNs.
+* **Operations:** documentation, monitoring, configuration and life-cycle management, and high availability.
+* **Security:** common network attacks such as ARP poisoning, MAC flooding, SYN floods and DHCP starvation, and the controls that stop them (ACLs, firewalls, device hardening).
+* **Troubleshooting:** the CompTIA troubleshooting method; cable, interface, switching, routing, wireless and performance issues; and the tools for each, from `ping` and `traceroute` to Wireshark.
+
+---
+
+## Repository layout
+
+Notes are organised by the five CompTIA Network+ (N10-009) exam domains. Each file covers one exam objective, with study notes, command examples and a security angle:
 
 ```text
 Net-Fundamentals/
@@ -28,3 +27,6 @@ Net-Fundamentals/
 ├── 04_Network_Security/          # Domain 4: security concepts, network attacks, device hardening
 ├── 05_Network_Troubleshooting/   # Domain 5: troubleshooting method; cable, routing, wireless issues
 └── 06_Troubleshooting_Tools/     # Domain 5 (obj. 5.5): device commands, CLI, hardware & software tools
+```
+
+`ROADMAP.md` maps the folders to the official exam objectives.
