@@ -18,13 +18,13 @@ This repository serves as a practical testing ground showcasing core competencie
 
 ## 📂 Repository Architecture
 
-The workspace utilizes a strictly organized, structured directory mapping. Each section is built as a standalone documentation hub featuring deep-dive theoretical concepts, actual PCAP/packet breakdown artifacts, and operational configuration blueprints:
+Notes are organised by the five CompTIA Network+ (N10-009) exam domains. Each file covers one exam objective, with study notes, command examples and a security angle showing how attackers abuse it and how to defend against it:
 
 ```text
 Net-Fundamentals/
-├── 01_OSI_Model_&_Protocols/      # Deep-dive encapsulation, headers, and layers 1-7 mappings
-├── 02_IP_Addressing_&_Subnetting/  # VLSM design matrices, CIDR notation, and supernetting labs
-├── 03_Routing_&_Switching/        # VLAN trunking, inter-VLAN routing, OSPF configurations, & STP
-├── 04_Network_Services/           # DNS zone transfers, DHCP handshakes (DORA), and SSH hardening
-├── 05_Packet_Analysis_Labs/       # Wireshark PCAP analysis artifacts, TCP stream carving, and traffic logs
-└── 06_Network_Security/           # Access Control Lists (ACLs), firewall profiles, and mitigation logs
+├── 01_OSI_and_TCP_Models/        # Domain 1: OSI & TCP/IP models, topologies, cloud, IPv4/IPv6, devices
+├── 02_Network_Implementations/   # Domain 2: switching, wireless, advanced routing, physical installs
+├── 03_Network_Operations/        # Domain 3: documentation, monitoring, DHCP, DNS, remote access, VPNs
+├── 04_Network_Security/          # Domain 4: security concepts, network attacks, device hardening
+├── 05_Network_Troubleshooting/   # Domain 5: troubleshooting method; cable, routing, wireless issues
+└── 06_Troubleshooting_Tools/     # Domain 5 (obj. 5.5): device commands, CLI, hardware & software tools
